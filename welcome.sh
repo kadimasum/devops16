@@ -1,3 +1,3 @@
 #! /usr/bin/bash
 
-echo "Welcome to Moringa!"
+echo "Welcome to Mombasa!"
